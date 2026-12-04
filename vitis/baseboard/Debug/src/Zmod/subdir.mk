@@ -1,0 +1,27 @@
+################################################################################
+# Automatically-generated file. Do not edit!
+################################################################################
+
+# Add inputs and outputs from these tool invocations to the build variables 
+C_SRCS += \
+../src/Zmod/zmodADC.c \
+../src/Zmod/zmodDAC.c 
+
+OBJS += \
+./src/Zmod/zmodADC.o \
+./src/Zmod/zmodDAC.o 
+
+C_DEPS += \
+./src/Zmod/zmodADC.d \
+./src/Zmod/zmodDAC.d 
+
+
+# Each subdirectory must supply rules for building sources it contributes
+src/Zmod/%.o: ../src/Zmod/%.c
+	@echo 'Building file: $<'
+	@echo 'Invoking: ARM v7 gcc compiler'
+	arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"$@" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/chatzimichail/Desktop/BaseBoard/vitis/platf/export/platf/sw/platf/freertos10_xilinx_domain/bspinclude/include -MMD -MP -MF"$(@:%.o=%.d)" -MT"$(@)" -o "$@" "$<"
+	@echo 'Finished building: $<'
+	@echo ' '
+
+

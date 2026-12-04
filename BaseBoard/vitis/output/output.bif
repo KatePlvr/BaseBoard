@@ -1,0 +1,7 @@
+//arch = zynq; split = false; format = BIN
+the_ROM_image:
+{
+	[bootloader]C:\Users\test.COMES\Desktop\baseProject\vitis2\FSBL\Debug\FSBL.elf
+	C:\Users\test.COMES\Desktop\baseProject\baseProject.runs\impl_1\design_1_wrapper.bit
+	C:\Users\test.COMES\Desktop\baseProject\vitis2\baseboard\Debug\baseboard.elf
+}

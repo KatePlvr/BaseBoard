@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="baseboard" location="C:/Users/test.COMES/Desktop/baseProject/vitis2/baseboard" platform="C:/Users/test.COMES/Desktop/baseProject/vitis2/platf/export/platf/platf.xpfm" platformUID="xilinx:::0.0(custom)" systemProject="baseboard_system" sysConfig="platf" runtime="C/C++" cpu="freertos10_xilinx_domain" cpuInstance="ps7_cortexa9_0" os="freertos10_xilinx" mssSignature="185701105bcb62f27d8f59fa1a664ad7">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.1320522935">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.1057089753" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="freertos_lwip_echo_server" hasBspSettings="true"/>
+</sdkproject:SdkProject>

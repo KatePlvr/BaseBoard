@@ -1,0 +1,10 @@
+2026-11-23T13:53:35.414612400255-13:53:35 **** Incremental Build of configuration Debug for project baseboard_system ****
+000-make all 
+000-Generating bif file for the system project
+000-generate_system_bif.bat 55438 C:/Users/chatzimichail/Desktop/BaseBoard/vitis/platf/export/platf/platf.xpfm freertos10_xilinx_domain C:/Users/chatzimichail/Desktop/BaseBoard/vitis/baseboard_system/Debug/system.bif
+000-sdcard_gen --xpfm C:/Users/chatzimichail/Desktop/BaseBoard/vitis/platf/export/platf/platf.xpfm --sys_config platf --bif C:/Users/chatzimichail/Desktop/BaseBoard/vitis/baseboard_system/Debug/system.bif --bitstream C:/Users/chatzimichail/Desktop/BaseBoard/vitis/baseboard/_ide/bitstream/design_1_wrapper.bit --elf C:/Users/chatzimichail/Desktop/BaseBoard/vitis/baseboard/Debug/baseboard.elf,ps7_cortexa9_0
+000-creating BOOT.BIN using C:/Users/chatzimichail/Desktop/BaseBoard/vitis/baseboard/_ide/bitstream/design_1_wrapper.bit
+000-Running C:/Xilinx/Vitis/2023.1/bin/bootgen  -image C:/Users/chatzimichail/Desktop/BaseBoard/vitis/baseboard_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+00255-
+13:53:42 Build Finished (took 7s.267ms)
+

@@ -1,0 +1,148 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.267944",
+   "Default View_TopLeft":"63,-381",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 9 -x 4520 -y -220 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 9 -x 4520 -y -200 -defaultsOSRD
+preplace port port-id_ext_reset_in_0 -pg 1 -lvl 0 -x -30 -y 30 -defaultsOSRD
+preplace port port-id_ZmodDcoClk_0 -pg 1 -lvl 0 -x -30 -y 120 -defaultsOSRD
+preplace port port-id_sZmodADC_CS_0 -pg 1 -lvl 9 -x 4520 -y 50 -defaultsOSRD
+preplace port port-id_sZmodRelayComH_0 -pg 1 -lvl 9 -x 4520 -y 250 -defaultsOSRD
+preplace port port-id_sZmodADC_SDIO_0 -pg 1 -lvl 9 -x 4520 -y 30 -defaultsOSRD
+preplace port port-id_sZmodCh2CouplingL_0 -pg 1 -lvl 9 -x 4520 -y 150 -defaultsOSRD
+preplace port port-id_sZmodCh2CouplingH_0 -pg 1 -lvl 9 -x 4520 -y 130 -defaultsOSRD
+preplace port port-id_sZmodCh1CouplingL_0 -pg 1 -lvl 9 -x 4520 -y 110 -defaultsOSRD
+preplace port port-id_sZmodCh1CouplingH_0 -pg 1 -lvl 9 -x 4520 -y 90 -defaultsOSRD
+preplace port port-id_sZmodCh2GainL_0 -pg 1 -lvl 9 -x 4520 -y 230 -defaultsOSRD
+preplace port port-id_sZmodCh2GainH_0 -pg 1 -lvl 9 -x 4520 -y 210 -defaultsOSRD
+preplace port port-id_iZmodSync_0 -pg 1 -lvl 9 -x 4520 -y 10 -defaultsOSRD
+preplace port port-id_sZmodCh1GainL_0 -pg 1 -lvl 9 -x 4520 -y 190 -defaultsOSRD
+preplace port port-id_sZmodCh1GainH_0 -pg 1 -lvl 9 -x 4520 -y 170 -defaultsOSRD
+preplace port port-id_ZmodAdcClkIn_n_0 -pg 1 -lvl 9 -x 4520 -y -10 -defaultsOSRD
+preplace port port-id_ZmodAdcClkIn_p_0 -pg 1 -lvl 9 -x 4520 -y -30 -defaultsOSRD
+preplace port port-id_sZmodADC_Sclk_0 -pg 1 -lvl 9 -x 4520 -y 70 -defaultsOSRD
+preplace port port-id_sZmodRelayComL_0 -pg 1 -lvl 9 -x 4520 -y 270 -defaultsOSRD
+preplace port port-id_sZmodDAC_SetFS1_0 -pg 1 -lvl 9 -x 4520 -y -430 -defaultsOSRD
+preplace port port-id_ZmodDAC_ClkIO_0 -pg 1 -lvl 9 -x 4520 -y -490 -defaultsOSRD
+preplace port port-id_ZmodDAC_ClkIn_0 -pg 1 -lvl 9 -x 4520 -y -470 -defaultsOSRD
+preplace port port-id_sZmodDAC_SDIO_0 -pg 1 -lvl 9 -x 4520 -y -530 -defaultsOSRD
+preplace port port-id_sZmodDAC_Reset_0 -pg 1 -lvl 9 -x 4520 -y -510 -defaultsOSRD
+preplace port port-id_sZmodDAC_CS_0 -pg 1 -lvl 9 -x 4520 -y -570 -defaultsOSRD
+preplace port port-id_sZmodDAC_SCLK_0 -pg 1 -lvl 9 -x 4520 -y -550 -defaultsOSRD
+preplace port port-id_sZmodDAC_SetFS2_0 -pg 1 -lvl 9 -x 4520 -y -410 -defaultsOSRD
+preplace port port-id_sZmodDAC_EnOut_0 -pg 1 -lvl 9 -x 4520 -y -390 -defaultsOSRD
+preplace portBus dZmodADC_Data_0 -pg 1 -lvl 0 -x -30 -y 140 -defaultsOSRD
+preplace portBus dZmodDAC_Data_0 -pg 1 -lvl 9 -x 4520 -y -450 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 560 -y -340 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 1 -x 560 -y 50 -defaultsOSRD
+preplace inst proc_sys_reset_1 -pg 1 -lvl 2 -x 1330 -y 60 -defaultsOSRD
+preplace inst ADC_ControlUnit_0 -pg 1 -lvl 3 -x 1840 -y 10 -defaultsOSRD
+preplace inst DAC_ControlUnit_0 -pg 1 -lvl 3 -x 1840 -y -500 -defaultsOSRD
+preplace inst rdEn_fifo_0 -pg 1 -lvl 7 -x 3590 -y -220 -defaultsOSRD
+preplace inst xlslice_0 -pg 1 -lvl 4 -x 2230 -y -230 -defaultsOSRD
+preplace inst xlslice_1 -pg 1 -lvl 4 -x 2230 -y -130 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 6 -x 3200 -y -170 -defaultsOSRD
+preplace inst mult_gen_0 -pg 1 -lvl 5 -x 2882 -y -80 -defaultsOSRD
+preplace inst mult_gen_1 -pg 1 -lvl 5 -x 2882 -y -240 -defaultsOSRD
+preplace inst rdEn_fifo_1 -pg 1 -lvl 7 -x 3590 -y 80 -defaultsOSRD
+preplace inst ZmodAWGController_0 -pg 1 -lvl 8 -x 4110 -y -460 -defaultsOSRD
+preplace inst ac_dc_coupling_0 -pg 1 -lvl 2 -x 1330 -y 430 -defaultsOSRD
+preplace inst proc_sys_reset_2 -pg 1 -lvl 2 -x 1330 -y 270 -defaultsOSRD
+preplace inst ZmodScopeController_0 -pg 1 -lvl 8 -x 4110 -y 1130 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 2 -x 1330 -y -130 -defaultsOSRD
+preplace inst fifo_generator_0 -pg 1 -lvl 8 -x 4110 -y -90 -defaultsOSRD
+preplace inst fifo_generator_1 -pg 1 -lvl 8 -x 4110 -y 200 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 3 -x 1840 -y -220 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 7 -x 3590 -y -380 -defaultsOSRD
+preplace inst testmode -pg 1 -lvl 4 -x 2230 -y 230 -defaultsOSRD
+preplace inst analogOut -pg 1 -lvl 5 -x 2882 -y -440 -defaultsOSRD
+preplace inst mult -pg 1 -lvl 5 -x 2882 -y 80 -defaultsOSRD
+preplace inst data_acquision -pg 1 -lvl 7 -x 3590 -y 1300 -defaultsOSRD
+preplace inst adc_gain -pg 1 -lvl 7 -x 3590 -y 1170 -defaultsOSRD
+preplace netloc ADC_ControlUnit_0_ch1HgCaADC 1 3 5 2050J -530 N -530 N -530 N -530 3880
+preplace netloc ADC_ControlUnit_0_ch1HgCgADC 1 3 5 NJ -20 2340 0 N 0 3450 -30 3810
+preplace netloc ADC_ControlUnit_0_ch2HgCaADC 1 3 5 NJ 40 2370 160 N 160 N 160 3780
+preplace netloc ADC_ControlUnit_0_ch2HgCgADC 1 3 5 NJ 20 2340 10 N 10 3470 -10 3790
+preplace netloc DAC_ControlUnit_0_ch1LgCaDAC 1 3 5 2030 -560 NJ -560 NJ -560 N -560 N
+preplace netloc DAC_ControlUnit_0_ch1LgCgDAC 1 3 5 2020 -580 NJ -580 NJ -580 N -580 N
+preplace netloc DAC_ControlUnit_0_ch2LgCaDAC 1 3 5 2070 -510 NJ -510 NJ -510 N -510 3900
+preplace netloc DAC_ControlUnit_0_ch2LgCgDAC 1 3 5 2040 -520 NJ -520 NJ -520 N -520 N
+preplace netloc Net 1 8 1 4380J 30n
+preplace netloc Net1 1 8 1 4360J -530n
+preplace netloc ZmodAWGController_0_ZmodDAC_ClkIO 1 8 1 4380J -490n
+preplace netloc ZmodAWGController_0_ZmodDAC_ClkIn 1 8 1 4440J -470n
+preplace netloc ZmodAWGController_0_dZmodDAC_Data 1 8 1 4450J -450n
+preplace netloc ZmodAWGController_0_sZmodDAC_CS 1 8 1 4340J -570n
+preplace netloc ZmodAWGController_0_sZmodDAC_EnOut 1 8 1 4500J -390n
+preplace netloc ZmodAWGController_0_sZmodDAC_Reset 1 8 1 4370J -510n
+preplace netloc ZmodAWGController_0_sZmodDAC_SCLK 1 8 1 4350J -550n
+preplace netloc ZmodAWGController_0_sZmodDAC_SetFS1 1 8 1 4460J -430n
+preplace netloc ZmodAWGController_0_sZmodDAC_SetFS2 1 8 1 4490J -410n
+preplace netloc ZmodDcoClk_0_1 1 0 8 0J 160 NJ 160 1500 130 N 130 2360 150 N 150 3480 190 3730
+preplace netloc ZmodScopeController_0_ZmodAdcClkIn_n 1 8 1 4360J -10n
+preplace netloc ZmodScopeController_0_ZmodAdcClkIn_p 1 8 1 4350J -30n
+preplace netloc ZmodScopeController_0_cDataAxisTdata 1 3 6 2130 -340 NJ -340 2990J -70 NJ -70 3890J 50 4330
+preplace netloc ZmodScopeController_0_cDataAxisTvalid 1 7 2 3910 -260 4340
+preplace netloc ZmodScopeController_0_iZmodSync 1 8 1 4370J 10n
+preplace netloc ZmodScopeController_0_sZmodADC_CS 1 8 1 4390J 50n
+preplace netloc ZmodScopeController_0_sZmodADC_Sclk 1 8 1 4400J 70n
+preplace netloc ZmodScopeController_0_sZmodCh1CouplingH 1 8 1 4410J 90n
+preplace netloc ZmodScopeController_0_sZmodCh1CouplingL 1 8 1 4420J 110n
+preplace netloc ZmodScopeController_0_sZmodCh1GainH 1 8 1 4450J 170n
+preplace netloc ZmodScopeController_0_sZmodCh1GainL 1 8 1 4460J 190n
+preplace netloc ZmodScopeController_0_sZmodCh2CouplingH 1 8 1 4430J 130n
+preplace netloc ZmodScopeController_0_sZmodCh2CouplingL 1 8 1 4440J 150n
+preplace netloc ZmodScopeController_0_sZmodCh2GainH 1 8 1 4470J 210n
+preplace netloc ZmodScopeController_0_sZmodCh2GainL 1 8 1 4480J 230n
+preplace netloc ZmodScopeController_0_sZmodRelayComH 1 8 1 4490J 250n
+preplace netloc ZmodScopeController_0_sZmodRelayComL 1 8 1 4500J 270n
+preplace netloc ac_dc_coupling_0_couplingCH1 1 2 6 NJ 420 NJ 420 NJ 420 NJ 420 NJ 420 3760
+preplace netloc ac_dc_coupling_0_couplingCH2 1 2 6 NJ 440 NJ 440 NJ 440 NJ 440 NJ 440 3750
+preplace netloc adc_gain_dout 1 7 1 3710 1170n
+preplace netloc analogOut_dout 1 5 3 2990 -490 N -490 3900
+preplace netloc clk_wiz_0_clk_100M 1 2 6 1520 140 NJ 140 NJ 140 3020J -80 3300 -100 3700
+preplace netloc clk_wiz_0_clk_100M90 1 1 7 1140 -260 1660 -600 N -600 2772 -500 N -500 3440 -60 3860
+preplace netloc clk_wiz_0_clk_400M90 1 2 6 1530 120 N 120 2350 170 N 170 N 170 3770
+preplace netloc clk_wiz_0_locked 1 1 2 1160 -230 1500
+preplace netloc clk_wiz_0_sys 1 1 7 1150 -250 1520 -410 N -410 2782 -380 N -380 3310 -80 3850
+preplace netloc dZmodADC_Data_0_1 1 0 8 -10J 170 NJ 170 N 170 N 170 2330 180 N 180 N 180 3740
+preplace netloc ext_reset_in_0_1 1 0 1 N 30
+preplace netloc fifo_generator_0_dout 1 4 4 2782 -330 N -330 3460 -90 N
+preplace netloc fifo_generator_0_prog_empty 1 6 3 3480 -110 3770J -250 4310
+preplace netloc fifo_generator_0_valid 1 7 2 3910 -660 4320
+preplace netloc fifo_generator_1_dout 1 4 4 2792 200 NJ 200 NJ 200 N
+preplace netloc fifo_generator_1_prog_empty 1 6 3 3480 0 3830J 60 4310
+preplace netloc mult_dout 1 4 2 2782 20 2980
+preplace netloc mult_gen_0_P 1 5 1 3010 -180n
+preplace netloc mult_gen_1_P 1 5 1 2980 -240n
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 1 2 1110 -240 1640
+preplace netloc proc_sys_reset_0_peripheral_reset 1 1 1 1120 -140n
+preplace netloc proc_sys_reset_1_peripheral_aresetn 1 2 6 1680J 110 2060 -350 N -350 3010 -310 3430 -50 3870
+preplace netloc proc_sys_reset_1_peripheral_reset 1 2 6 1510 160 NJ 160 2340J 190 NJ 190 3460 -20 3900
+preplace netloc proc_sys_reset_2_peripheral_aresetn 1 1 2 1160 510 1540
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 3 320 -230 800 -300 1670
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 2 330 -220 790
+preplace netloc rdEn_fifo_0_enable 1 7 1 3900 -220n
+preplace netloc rdEn_fifo_1_enable 1 7 1 3800 80n
+preplace netloc testmode_dout 1 4 4 N 230 N 230 N 230 3820
+preplace netloc xlconcat_0_dout 1 6 2 3410 -480 3890J
+preplace netloc xlconstant_0_dout 1 7 1 3720 1160n
+preplace netloc xlslice_0_Dout 1 4 4 2350 -160 3000 -240 3420 -120 3800
+preplace netloc xlslice_1_Dout 1 4 4 2340 -320 N -320 3470 -40 3840
+preplace netloc processing_system7_0_DDR 1 1 8 790J -400 N -400 N -400 2340 -360 N -360 3320 -140 3720 -240 4500
+preplace netloc processing_system7_0_FIXED_IO 1 1 8 NJ -370 1530 -380 2020 -370 N -370 N -370 3450 -130 3780 -230 4380
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 2 NJ -330 1530J
+preplace netloc ps7_0_axi_periph_M00_AXI 1 2 2 1690 100 1990
+preplace netloc ps7_0_axi_periph_M01_AXI 1 2 2 1690 -590 2010
+preplace netloc ps7_0_axi_periph_M02_AXI 1 1 3 1130 -390 NJ -390 2000
+levelinfo -pg 1 -30 560 1330 1840 2230 2882 3200 3590 4110 4520
+pagesize -pg 1 -db -bbox -sgen -250 -1030 4740 1430
+"
+}
+{
+   "da_axi4_cnt":"3",
+   "da_ps7_cnt":"1"
+}

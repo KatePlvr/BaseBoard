@@ -1,0 +1,83 @@
+13:53:26 **** Incremental Build of configuration Debug for project baseboard ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/app_functions.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/app_functions.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/chatzimichail/Desktop/BaseBoard/vitis/platf/export/platf/sw/platf/freertos10_xilinx_domain/bspinclude/include -MMD -MP -MF"src/app_functions.d" -MT"src/app_functions.o" -o "src/app_functions.o" "../src/app_functions.c"
+'Finished building: ../src/app_functions.c'
+' '
+'Building file: ../src/calibration_DAC_ADC.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/calibration_DAC_ADC.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/chatzimichail/Desktop/BaseBoard/vitis/platf/export/platf/sw/platf/freertos10_xilinx_domain/bspinclude/include -MMD -MP -MF"src/calibration_DAC_ADC.d" -MT"src/calibration_DAC_ADC.o" -o "src/calibration_DAC_ADC.o" "../src/calibration_DAC_ADC.c"
+'Finished building: ../src/calibration_DAC_ADC.c'
+' '
+'Building file: ../src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/chatzimichail/Desktop/BaseBoard/vitis/platf/export/platf/sw/platf/freertos10_xilinx_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'network_thread':
+../src/main.c:117:30: warning: multi-character character constant [-Wmultichar]
+  117 |         u32 Pattern1 = (u32)('UPat');
+      |                              ^~~~~~
+../src/main.c:119:19: warning: multi-character character constant [-Wmultichar]
+  119 |     u32 Patt[] = {'Base', 'boar', 'd  .'};
+      |                   ^~~~~~
+../src/main.c:119:27: warning: multi-character character constant [-Wmultichar]
+  119 |     u32 Patt[] = {'Base', 'boar', 'd  .'};
+      |                           ^~~~~~
+../src/main.c:119:35: warning: multi-character character constant [-Wmultichar]
+  119 |     u32 Patt[] = {'Base', 'boar', 'd  .'};
+      |                                   ^~~~~~
+'Finished building: ../src/main.c'
+' '
+'Building file: ../src/tcp_comm.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/tcp_comm.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/chatzimichail/Desktop/BaseBoard/vitis/platf/export/platf/sw/platf/freertos10_xilinx_domain/bspinclude/include -MMD -MP -MF"src/tcp_comm.d" -MT"src/tcp_comm.o" -o "src/tcp_comm.o" "../src/tcp_comm.c"
+'Finished building: ../src/tcp_comm.c'
+' '
+'Building file: ../src/tcp_sync.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/tcp_sync.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/chatzimichail/Desktop/BaseBoard/vitis/platf/export/platf/sw/platf/freertos10_xilinx_domain/bspinclude/include -MMD -MP -MF"src/tcp_sync.d" -MT"src/tcp_sync.o" -o "src/tcp_sync.o" "../src/tcp_sync.c"
+../src/tcp_sync.c: In function 'process_tcp_sync_data_0':
+../src/tcp_sync.c:196:34: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  196 |                         regAddr =(unsigned long long int *)(((unsigned long long int)(regAddr_H) << 32) | (unsigned long long int)regAddr_L);
+      |                                  ^
+../src/tcp_sync.c:196:33: warning: assignment to 'long long unsigned int' from 'long long unsigned int *' makes integer from pointer without a cast [-Wint-conversion]
+  196 |                         regAddr =(unsigned long long int *)(((unsigned long long int)(regAddr_H) << 32) | (unsigned long long int)regAddr_L);
+      |                                 ^
+../src/tcp_sync.c:225:34: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  225 |                         regAddr =(unsigned long long int *)(((unsigned long long int)(regAddr_H) << 32) | (unsigned long long int)regAddr_L);
+      |                                  ^
+../src/tcp_sync.c:225:33: warning: assignment to 'long long unsigned int' from 'long long unsigned int *' makes integer from pointer without a cast [-Wint-conversion]
+  225 |                         regAddr =(unsigned long long int *)(((unsigned long long int)(regAddr_H) << 32) | (unsigned long long int)regAddr_L);
+      |                                 ^
+../src/tcp_sync.c:247:35: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  247 |                         dramAddr =(unsigned long long int *)(((unsigned long long int)(dramAddr_H) << 32) | (unsigned long long int)dramAddr_L);
+      |                                   ^
+../src/tcp_sync.c:303:35: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  303 |                         dramAddr =(unsigned long long int *)(((unsigned long long int)(dramAddr_H) << 32) | (unsigned long long int)dramAddr_L);
+      |                                   ^
+../src/tcp_sync.c:163:32: warning: variable 'dramAddr_res' set but not used [-Wunused-but-set-variable]
+  163 |         unsigned long long int dramAddr_res;
+      |                                ^~~~~~~~~~~~
+../src/tcp_sync.c:162:32: warning: variable 'dramAddr_params' set but not used [-Wunused-but-set-variable]
+  162 |         unsigned long long int dramAddr_params;
+      |                                ^~~~~~~~~~~~~~~
+'Finished building: ../src/tcp_sync.c'
+' '
+'Building target: baseboard.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/chatzimichail/Desktop/BaseBoard/vitis/platf/export/platf/sw/platf/freertos10_xilinx_domain/bsplib/lib -o "baseboard.elf"  ./src/Zmod/baremetal/flash/flash.o  ./src/Zmod/zmodADC.o ./src/Zmod/zmodDAC.o  ./src/app_functions.o ./src/calibration_DAC_ADC.o ./src/iic_phyreset.o ./src/main.o ./src/tcp_comm.o ./src/tcp_sync.o ./src/xspips_flash_polled_example.o   -Wl,--start-group,-lxil,-lfreertos,-lgcc,-lc,--end-group -Wl,--start-group,-lxil,-llwip4,-lgcc,-lc,--end-group
+'Finished building target: baseboard.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size baseboard.elf  |tee "baseboard.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+ 197053	   3516	14989376	15189945	 e7c7b9	baseboard.elf
+'Finished building: baseboard.elf.size'
+' '
+
+13:53:29 Build Finished (took 2s.777ms)
+

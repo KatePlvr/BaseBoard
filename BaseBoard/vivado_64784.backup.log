@@ -1,0 +1,451 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Fri Jun 23 14:38:54 2023
+# Process ID: 64784
+# Current directory: C:/Users/test.COMES/Desktop/baseProject
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent45064 C:\Users\test.COMES\Desktop\baseProject\baseProject.xpr
+# Log file: C:/Users/test.COMES/Desktop/baseProject/vivado.log
+# Journal file: C:/Users/test.COMES/Desktop/baseProject\vivado.jou
+# Running On: SILENCIO-I, OS: Windows, CPU Frequency: 3298 MHz, CPU Physical cores: 6, Host memory: 68614 MB
+#-----------------------------------------------------------
+start_gui
+Sourcing tcl script 'C:/Users/test.COMES/AppData/Roaming/Xilinx/Vivado/Vivado_init.tcl'
+open_project C:/Users/test.COMES/Desktop/baseProject/baseProject.xpr
+WARNING: [Board 49-91] Board repository path '~9.1dataoardsoard_files' does not exist, it will not be used to search board files.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-91] Board repository path '~9.1dataoardsoard_files' does not exist, it will not be used to search board files.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/test.COMES/Desktop/baseProject/ipblock'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2022.2/data/ip'.
+open_project: Time (s): cpu = 00:00:36 ; elapsed = 00:00:17 . Memory (MB): peak = 1837.133 ; gain = 446.887
+open_run impl_1
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.322 . Memory (MB): peak = 2268.508 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 390 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2022.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'design_1_i/clk_wiz_0/clk_in1' is not directly connected to top level port. Synthesis is ignored for IBUF_LOW_PWR but preserved for implementation.
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  tcl.collectionResultDisplayLimit
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2949.164 ; gain = 0.000
+Restored from archive | CPU: 2.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2949.164 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2949.164 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 82 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 68 instances
+  IOBUF => IOBUF (IBUF, OBUFT): 2 instances
+  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUFDS(x2)): 1 instance 
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 11 instances
+
+open_run: Time (s): cpu = 00:00:49 ; elapsed = 00:00:32 . Memory (MB): peak = 3110.145 ; gain = 1234.270
+open_report: Time (s): cpu = 00:00:12 ; elapsed = 00:00:08 . Memory (MB): peak = 3166.715 ; gain = 2.109
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+update_compile_order -fileset sources_1
+ipx::edit_ip_in_project -upgrade true -name ZmodScopeController_v1_2_project -directory C:/Users/test.COMES/Desktop/baseProject/baseProject.tmp/ZmodScopeController_v1_2_project c:/Users/test.COMES/Desktop/baseProject/ipblock/ADC_DAC/ip/Zmods/ZmodScopeController/component.xml
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'c:/users/test.comes/desktop/baseproject/baseproject.tmp/zmodscopecontroller_v1_2_project'
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2022.2/data/ip'.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:05 . Memory (MB): peak = 3256.262 ; gain = 6.711
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/test.COMES/Desktop/baseProject/ipblock'.
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+ipx::edit_ip_in_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:07 . Memory (MB): peak = 3256.262 ; gain = 6.711
+update_compile_order -fileset sources_1
+close_project
+open_bd_design {C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/sources_1/bd/design_1/design_1.bd}
+Reading block design file <C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/sources_1/bd/design_1/design_1.bd>...
+Adding component instance block -- xilinx.com:ip:processing_system7:5.5 - processing_system7_0
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - proc_sys_reset_0
+Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0
+Adding component instance block -- xilinx.com:ip:xlconstant:1.1 - testmode
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - proc_sys_reset_1
+Adding component instance block -- upatras.gr:user:ADC_ControlUnit:1.0 - ADC_ControlUnit_0
+Adding component instance block -- xilinx.com:ip:axi_interconnect:2.1 - ps7_0_axi_periph
+Adding component instance block -- xilinx.com:ip:axi_crossbar:2.1 - xbar
+Adding component instance block -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding component instance block -- xilinx.com:ip:axi_clock_converter:2.1 - auto_cc
+Adding component instance block -- xilinx.com:ip:axi_clock_converter:2.1 - auto_cc
+Adding component instance block -- upatras.gr:user:DAC_ControlUnit:1.0 - DAC_ControlUnit_0
+Adding component instance block -- xilinx.com:ip:xlconstant:1.1 - analogOut
+Adding component instance block -- xilinx.com:ip:fifo_generator:13.2 - fifo_generator_0
+INFO: [xilinx.com:ip:fifo_generator:13.2-5968] /fifo_generator_0Executing the post_config_ip from bd
+Adding component instance block -- xilinx.com:module_ref:rdEn_fifo:1.0 - rdEn_fifo_0
+Adding component instance block -- xilinx.com:ip:xlslice:1.0 - xlslice_0
+Adding component instance block -- xilinx.com:ip:xlslice:1.0 - xlslice_1
+Adding component instance block -- xilinx.com:ip:xlconcat:2.1 - xlconcat_0
+Adding component instance block -- xilinx.com:ip:system_ila:1.1 - system_ila_0
+Adding component instance block -- xilinx.com:ip:mult_gen:12.0 - mult_gen_0
+Adding component instance block -- xilinx.com:ip:mult_gen:12.0 - mult_gen_1
+Adding component instance block -- xilinx.com:ip:xlconstant:1.1 - mult
+Adding component instance block -- xilinx.com:ip:fifo_generator:13.2 - fifo_generator_1
+INFO: [xilinx.com:ip:fifo_generator:13.2-5968] /fifo_generator_1Executing the post_config_ip from bd
+Adding component instance block -- xilinx.com:module_ref:rdEn_fifo:1.0 - rdEn_fifo_1
+Adding component instance block -- digilent.com:user:ZmodAWGController:1.1 - ZmodAWGController_0
+Adding component instance block -- digilent.com:user:ZmodScopeController:1.2 - ZmodScopeController_0
+Adding component instance block -- xilinx.com:ip:xlconstant:1.1 - data_acquision
+Successfully read diagram <design_1> from block design file <C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/sources_1/bd/design_1/design_1.bd>
+startgroup
+set_property CONFIG.kExtRelayConfigEn {true} [get_bd_cells ZmodScopeController_0]
+endgroup
+startgroup
+set_property -dict [list \
+  CONFIG.kExtRelayConfigEn {false} \
+  CONFIG.kExtSyncEn {false} \
+] [get_bd_cells ZmodScopeController_0]
+endgroup
+ipx::edit_ip_in_project -upgrade true -name ZmodScopeController_v1_2_project -directory C:/Users/test.COMES/Desktop/baseProject/baseProject.tmp/ZmodScopeController_v1_2_project c:/Users/test.COMES/Desktop/baseProject/ipblock/ADC_DAC/ip/Zmods/ZmodScopeController/component.xml
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'c:/users/test.comes/desktop/baseproject/baseproject.tmp/zmodscopecontroller_v1_2_project'
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2022.2/data/ip'.
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at D:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/test.COMES/Desktop/baseProject/ipblock'.
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+ipx::edit_ip_in_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 3473.750 ; gain = 0.000
+current_project baseProject
+current_project ZmodScopeController_v1_2_project
+current_project baseProject
+set_property STEPS.PLACE_DESIGN.ARGS.DIRECTIVE Explore [get_runs impl_1]
+set_property STEPS.PHYS_OPT_DESIGN.ARGS.DIRECTIVE AggressiveExplore [get_runs impl_1]
+set_property STEPS.ROUTE_DESIGN.ARGS.DIRECTIVE NoTimingRelaxation [get_runs impl_1]
+set_property STEPS.POST_ROUTE_PHYS_OPT_DESIGN.IS_ENABLED true [get_runs impl_1]
+set_property STEPS.POST_ROUTE_PHYS_OPT_DESIGN.ARGS.DIRECTIVE AggressiveExplore [get_runs impl_1]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\test.COMES\Desktop\baseProject\ipblock\ADC_DAC\ip\Zmods\ZmodScopeController\src\ResetBridge.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\test.COMES\Desktop\baseProject\ipblock\ADC_DAC\ip\Zmods\ZmodScopeController\src\SyncAsync.vhd:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [c:\Users\test.COMES\Desktop\baseProject\ipblock\ADC_DAC\ip\Zmods\ZmodScopeController\src\ZmodScopeController.vhd:]
+save_bd_design
+Wrote  : <C:\Users\test.COMES\Desktop\baseProject\baseProject.srcs\sources_1\bd\design_1\design_1.bd> 
+Wrote  : <C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/sources_1/bd/design_1/ui/bd_1f5defd0.ui> 
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp with file C:/Users/test.COMES/Desktop/baseProject/baseProject.runs/synth_1/design_1_wrapper.dcp
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+WARNING: [BD 41-1781] Updates have been made to one or more nets/interface connections marked for debug.
+Debug nets, which are already connected to any ILA IP core in the block-design, will be automatically available for debug in Hardware Manager.
+For unconnected Debug nets, please open synthesized design and use 'Set Up Debug' wizard to insert, modify or delete Debug Cores. 
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortAWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortAType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortBWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortBType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortAWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortAType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortBWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortBType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortAWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortAType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortBWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortBType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortAWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortAType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortBWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortBType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+WARNING: [BD 41-927] Following properties on pin /ZmodAWGController_0/DAC_InIO_Clk have been updated from connected ip, but BD cell '/ZmodAWGController_0' does not accept parameter changes, so they may not be synchronized with cell properties:
+	PHASE = 90.0 
+Please resolve any mismatches by directly setting properties on BD cell </ZmodAWGController_0> to completely resolve these warnings.
+WARNING: [BD 41-927] Following properties on pin /ZmodScopeController_0/ADC_SamplingClk have been updated from connected ip, but BD cell '/ZmodScopeController_0' does not accept parameter changes, so they may not be synchronized with cell properties:
+	PHASE = 90.0 
+Please resolve any mismatches by directly setting properties on BD cell </ZmodScopeController_0> to completely resolve these warnings.
+WARNING: [BD 41-927] Following properties on pin /ZmodScopeController_0/ADC_InClk have been updated from connected ip, but BD cell '/ZmodScopeController_0' does not accept parameter changes, so they may not be synchronized with cell properties:
+	PHASE = 90.0 
+Please resolve any mismatches by directly setting properties on BD cell </ZmodScopeController_0> to completely resolve these warnings.
+Wrote  : <C:\Users\test.COMES\Desktop\baseProject\baseProject.srcs\sources_1\bd\design_1\design_1.bd> 
+VHDL Output written to : c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/synth/design_1.vhd
+VHDL Output written to : c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/sim/design_1.vhd
+VHDL Output written to : c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0_ooc.xdc'
+Exporting to file c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/bd_0/hw_handoff/design_1_system_ila_0_0.hwh
+Generated Hardware Definition File c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/bd_0/synth/design_1_system_ila_0_0.hwdef
+INFO: [BD 41-1029] Generation completed for the IP Integrator block system_ila_0 .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/s00_couplers/auto_pc .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_ooc.xdc'
+INFO: [IP_Flow 19-5611] Unable to find an associated reset port for the interface 'S_AXI'. A default connection has been created.
+INFO: [IP_Flow 19-5611] Unable to find an associated reset port for the interface 'M_AXI'. A default connection has been created.
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/m00_couplers/auto_cc .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_ooc.xdc'
+INFO: [IP_Flow 19-5611] Unable to find an associated reset port for the interface 'S_AXI'. A default connection has been created.
+INFO: [IP_Flow 19-5611] Unable to find an associated reset port for the interface 'M_AXI'. A default connection has been created.
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/m01_couplers/auto_cc .
+Exporting to file c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/hw_handoff/design_1.hwh
+Generated Hardware Definition File c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/synth/design_1.hwdef
+INFO: [IP_Flow 19-6930] IPCACHE: runCacheChecks() number of threads = 8
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_auto_cc_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_auto_cc_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_auto_pc_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_system_ila_0_0
+INFO: [IP_Flow 19-8020] IPCACHE: runCacheChecks() calling threadPool finishWork()
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_auto_cc_0
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry b8267a8efaab0955 to dir: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1.dcp to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0.dcp.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0.dcp
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_sim_netlist.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_sim_netlist.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_sim_netlist.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_sim_netlist.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_sim_netlist.vhdl
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_stub.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_stub.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_stub.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_stub.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_stub.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_stub.vhdl
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP design_1_auto_cc_0, cache-ID = b8267a8efaab0955; cache size = 29.111 MB.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_auto_cc_1
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry b8267a8efaab0955 to dir: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1.dcp to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1.dcp.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1.dcp
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_sim_netlist.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_sim_netlist.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_sim_netlist.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_sim_netlist.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_sim_netlist.vhdl
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_stub.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_stub.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_stub.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_stub.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_stub.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_stub.vhdl
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP design_1_auto_cc_1, cache-ID = b8267a8efaab0955; cache size = 29.111 MB.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_auto_pc_0
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry 82bd389caa5f301c to dir: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/8/2/82bd389caa5f301c/design_1_auto_pc_0.dcp to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0.dcp.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0.dcp
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/8/2/82bd389caa5f301c/design_1_auto_pc_0_sim_netlist.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_sim_netlist.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_sim_netlist.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/8/2/82bd389caa5f301c/design_1_auto_pc_0_sim_netlist.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_sim_netlist.vhdl
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/8/2/82bd389caa5f301c/design_1_auto_pc_0_stub.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_stub.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_stub.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/8/2/82bd389caa5f301c/design_1_auto_pc_0_stub.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_stub.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_stub.vhdl
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP design_1_auto_pc_0, cache-ID = 82bd389caa5f301c; cache size = 29.111 MB.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_system_ila_0_0
+[Fri Jun 23 15:45:59 2023] Launched design_1_system_ila_0_0_synth_1, synth_1...
+Run output will be captured here:
+design_1_system_ila_0_0_synth_1: C:/Users/test.COMES/Desktop/baseProject/baseProject.runs/design_1_system_ila_0_0_synth_1/runme.log
+synth_1: C:/Users/test.COMES/Desktop/baseProject/baseProject.runs/synth_1/runme.log
+[Fri Jun 23 15:46:00 2023] Launched impl_1...
+Run output will be captured here: C:/Users/test.COMES/Desktop/baseProject/baseProject.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:46 ; elapsed = 00:00:54 . Memory (MB): peak = 4082.484 ; gain = 63.324
+open_bd_design {C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/sources_1/bd/design_1/design_1.bd}
+create_ip_run [get_files -of_objects [get_fileset sources_1] C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/sources_1/bd/design_1/design_1.bd]
+refresh_design
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.352 . Memory (MB): peak = 4134.086 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 390 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2022.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'design_1_i/clk_wiz_0/clk_in1' is not directly connected to top level port. Synthesis is ignored for IBUF_LOW_PWR but preserved for implementation.
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 4134.086 ; gain = 0.000
+Restored from archive | CPU: 2.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 4134.086 ; gain = 0.000
+refresh_design: Time (s): cpu = 00:00:28 ; elapsed = 00:00:16 . Memory (MB): peak = 4134.086 ; gain = 49.012
+open_report: Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 4147.047 ; gain = 8.504
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+current_project ZmodScopeController_v1_2_project
+current_project baseProject
+open_bd_design {C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/sources_1/bd/design_1/design_1.bd}
+open_bd_design {C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/sources_1/bd/design_1/design_1.bd}
+startgroup
+set_property -dict [list \
+  CONFIG.CLKOUT1_JITTER {130.958} \
+  CONFIG.CLKOUT1_PHASE_ERROR {98.575} \
+  CONFIG.CLKOUT2_JITTER {114.829} \
+  CONFIG.CLKOUT2_PHASE_ERROR {98.575} \
+  CONFIG.CLKOUT2_REQUESTED_OUT_FREQ {200.000} \
+  CONFIG.CLKOUT3_JITTER {130.958} \
+  CONFIG.CLKOUT3_PHASE_ERROR {98.575} \
+  CONFIG.CLKOUT4_JITTER {130.958} \
+  CONFIG.CLKOUT4_PHASE_ERROR {98.575} \
+  CONFIG.MMCM_CLKFBOUT_MULT_F {10.000} \
+  CONFIG.MMCM_CLKOUT0_DIVIDE_F {10.000} \
+  CONFIG.MMCM_CLKOUT1_DIVIDE {5} \
+  CONFIG.MMCM_CLKOUT2_DIVIDE {10} \
+  CONFIG.MMCM_CLKOUT3_DIVIDE {10} \
+] [get_bd_cells clk_wiz_0]
+endgroup
+startgroup
+set_property CONFIG.kADC_ClkDiv {2} [get_bd_cells ZmodScopeController_0]
+endgroup
+save_bd_design
+Wrote  : <C:\Users\test.COMES\Desktop\baseProject\baseProject.srcs\sources_1\bd\design_1\design_1.bd> 
+Wrote  : <C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/sources_1/bd/design_1/ui/bd_1f5defd0.ui> 
+reset_run design_1_clk_wiz_0_0_synth_1
+reset_run design_1_ZmodScopeController_0_0_synth_1
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/utils_1/imports/synth_1/design_1_wrapper.dcp with file C:/Users/test.COMES/Desktop/baseProject/baseProject.runs/synth_1/design_1_wrapper.dcp
+launch_runs impl_1 -jobs 8
+WARNING: [BD 41-1781] Updates have been made to one or more nets/interface connections marked for debug.
+Debug nets, which are already connected to any ILA IP core in the block-design, will be automatically available for debug in Hardware Manager.
+For unconnected Debug nets, please open synthesized design and use 'Set Up Debug' wizard to insert, modify or delete Debug Cores. 
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortAWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortAType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortBWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortBType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortAWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortAType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortBWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_1 PortBType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:clk_wiz:6.0-1] /clk_wiz_0 clk_wiz propagate
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortAWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortAType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortBWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortBType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortAWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortAType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortBWidth has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+INFO: [xilinx.com:ip:mult_gen:12.0-913] /mult_gen_0 PortBType has been set to manual on the GUI. It will not be updated during validation with a propagated value.
+WARNING: [BD 41-927] Following properties on pin /ZmodAWGController_0/DAC_InIO_Clk have been updated from connected ip, but BD cell '/ZmodAWGController_0' does not accept parameter changes, so they may not be synchronized with cell properties:
+	PHASE = 90.0 
+Please resolve any mismatches by directly setting properties on BD cell </ZmodAWGController_0> to completely resolve these warnings.
+WARNING: [BD 41-927] Following properties on pin /ZmodScopeController_0/ADC_SamplingClk have been updated from connected ip, but BD cell '/ZmodScopeController_0' does not accept parameter changes, so they may not be synchronized with cell properties:
+	PHASE = 90.0 
+Please resolve any mismatches by directly setting properties on BD cell </ZmodScopeController_0> to completely resolve these warnings.
+WARNING: [BD 41-927] Following properties on pin /ZmodScopeController_0/ADC_InClk have been updated from connected ip, but BD cell '/ZmodScopeController_0' does not accept parameter changes, so they may not be synchronized with cell properties:
+	PHASE = 90.0 
+Please resolve any mismatches by directly setting properties on BD cell </ZmodScopeController_0> to completely resolve these warnings.
+Wrote  : <C:\Users\test.COMES\Desktop\baseProject\baseProject.srcs\sources_1\bd\design_1\design_1.bd> 
+VHDL Output written to : c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/synth/design_1.vhd
+VHDL Output written to : c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/sim/design_1.vhd
+VHDL Output written to : c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd
+INFO: [BD 41-1029] Generation completed for the IP Integrator block clk_wiz_0 .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0_ooc.xdc'
+Exporting to file c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/bd_0/hw_handoff/design_1_system_ila_0_0.hwh
+Generated Hardware Definition File c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/bd_0/synth/design_1_system_ila_0_0.hwdef
+INFO: [BD 41-1029] Generation completed for the IP Integrator block system_ila_0 .
+Generating c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_ZmodScopeController_0_0/ConstrsZmodADC.xdc....
+  sampling_period: 10000
+  data_bus_width: 14
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ZmodScopeController_0 .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/s00_couplers/auto_pc .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_ooc.xdc'
+INFO: [IP_Flow 19-5611] Unable to find an associated reset port for the interface 'S_AXI'. A default connection has been created.
+INFO: [IP_Flow 19-5611] Unable to find an associated reset port for the interface 'M_AXI'. A default connection has been created.
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/m00_couplers/auto_cc .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_ooc.xdc'
+INFO: [IP_Flow 19-5611] Unable to find an associated reset port for the interface 'S_AXI'. A default connection has been created.
+INFO: [IP_Flow 19-5611] Unable to find an associated reset port for the interface 'M_AXI'. A default connection has been created.
+INFO: [BD 41-1029] Generation completed for the IP Integrator block ps7_0_axi_periph/m01_couplers/auto_cc .
+Exporting to file c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/hw_handoff/design_1.hwh
+Generated Hardware Definition File c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/synth/design_1.hwdef
+INFO: [IP_Flow 19-6930] IPCACHE: runCacheChecks() number of threads = 8
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_ZmodScopeController_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_auto_cc_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_auto_cc_1
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_auto_pc_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_clk_wiz_0_0
+INFO: [IP_Flow 19-6921] IPCACHE: Adding cache check func to thread queue for IP design_1_system_ila_0_0
+INFO: [IP_Flow 19-8020] IPCACHE: runCacheChecks() calling threadPool finishWork()
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_ZmodScopeController_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_auto_cc_0
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry b8267a8efaab0955 to dir: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1.dcp to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0.dcp.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0.dcp
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_sim_netlist.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_sim_netlist.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_sim_netlist.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_sim_netlist.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_sim_netlist.vhdl
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_stub.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_stub.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_stub.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_stub.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_stub.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_0/design_1_auto_cc_0_stub.vhdl
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP design_1_auto_cc_0, cache-ID = b8267a8efaab0955; cache size = 36.655 MB.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_auto_cc_1
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry b8267a8efaab0955 to dir: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1.dcp to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1.dcp.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1.dcp
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_sim_netlist.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_sim_netlist.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_sim_netlist.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_sim_netlist.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_sim_netlist.vhdl
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_stub.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_stub.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_stub.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/b/8/b8267a8efaab0955/design_1_auto_cc_1_stub.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_stub.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_cc_1/design_1_auto_cc_1_stub.vhdl
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP design_1_auto_cc_1, cache-ID = b8267a8efaab0955; cache size = 36.655 MB.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_auto_pc_0
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry 82bd389caa5f301c to dir: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/8/2/82bd389caa5f301c/design_1_auto_pc_0.dcp to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0.dcp.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0.dcp
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/8/2/82bd389caa5f301c/design_1_auto_pc_0_sim_netlist.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_sim_netlist.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_sim_netlist.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/8/2/82bd389caa5f301c/design_1_auto_pc_0_sim_netlist.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_sim_netlist.vhdl
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/8/2/82bd389caa5f301c/design_1_auto_pc_0_stub.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_stub.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_stub.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/8/2/82bd389caa5f301c/design_1_auto_pc_0_stub.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_stub.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_auto_pc_0/design_1_auto_pc_0_stub.vhdl
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP design_1_auto_pc_0, cache-ID = 82bd389caa5f301c; cache size = 36.655 MB.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_clk_wiz_0_0
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_system_ila_0_0
+INFO: [IP_Flow 19-6922] IPCACHE: Exporting cached entry 34516d02056badab to dir: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/3/4/34516d02056badab/design_1_system_ila_0_0.dcp to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0.dcp.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0.dcp
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/3/4/34516d02056badab/design_1_system_ila_0_0_sim_netlist.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0_sim_netlist.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0_sim_netlist.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/3/4/34516d02056badab/design_1_system_ila_0_0_sim_netlist.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0_sim_netlist.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0_sim_netlist.vhdl
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/3/4/34516d02056badab/design_1_system_ila_0_0_stub.v to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0_stub.v.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0_stub.v
+INFO: [IP_Flow 19-6928] IPCACHE: copied cached file c:/Users/test.COMES/Desktop/baseProject/baseProject.cache/ip/2022.2/3/4/34516d02056badab/design_1_system_ila_0_0_stub.vhdl to c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0_stub.vhdl.
+INFO: [IP_Flow 19-6926] IPCACHE: added file to list for BOM: c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_system_ila_0_0/design_1_system_ila_0_0_stub.vhdl
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP design_1_system_ila_0_0, cache-ID = 34516d02056badab; cache size = 36.655 MB.
+config_ip_cache: Time (s): cpu = 00:00:15 ; elapsed = 00:00:11 . Memory (MB): peak = 4247.945 ; gain = 10.371
+[Fri Jun 23 16:04:41 2023] Launched design_1_clk_wiz_0_0_synth_1, design_1_ZmodScopeController_0_0_synth_1, synth_1...
+Run output will be captured here:
+design_1_clk_wiz_0_0_synth_1: C:/Users/test.COMES/Desktop/baseProject/baseProject.runs/design_1_clk_wiz_0_0_synth_1/runme.log
+design_1_ZmodScopeController_0_0_synth_1: C:/Users/test.COMES/Desktop/baseProject/baseProject.runs/design_1_ZmodScopeController_0_0_synth_1/runme.log
+synth_1: C:/Users/test.COMES/Desktop/baseProject/baseProject.runs/synth_1/runme.log
+[Fri Jun 23 16:04:41 2023] Launched impl_1...
+Run output will be captured here: C:/Users/test.COMES/Desktop/baseProject/baseProject.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:42 ; elapsed = 00:00:49 . Memory (MB): peak = 4247.945 ; gain = 24.332
+write_hw_platform -fixed -include_bit -force -file C:/Users/test.COMES/Desktop/baseProject/design_1_wrapper.xsa
+INFO: [Project 1-1918] Creating Hardware Platform: C:/Users/test.COMES/Desktop/baseProject/design_1_wrapper.xsa ...

@@ -1,0 +1,23 @@
+srcscan starts
+=============== Using vdb files for VHDL std libs ===========
+INFO: VHDL library search path for library "std" is now "D:/Xilinx/Vivado/2022.2/data/precomp_hsv/vhdl/std" (VHDL-1505)
+INFO: VHDL library search path for library "synopsys" is now "D:/Xilinx/Vivado/2022.2/data/precomp_hsv/vhdl/synopsys" (VHDL-1505)
+INFO: VHDL library search path for library "ieee" is now "D:/Xilinx/Vivado/2022.2/data/precomp_hsv/vhdl/ieee" (VHDL-1505)
+INFO: VHDL library search path for library "unimacro" is now "D:/Xilinx/Vivado/2022.2/data/precomp_hsv/vhdl/unimacro" (VHDL-1505)
+INFO: VHDL library search path for library "unisim" is now "D:/Xilinx/Vivado/2022.2/data/precomp_hsv/vhdl/unisim" (VHDL-1505)
+INFO: VHDL library search path for library "vl" is now "D:/Xilinx/Vivado/2022.2/data/precomp_hsv/vhdl/vl" (VHDL-1505)
+INFO: VHDL library search path for library "xpm" is now "D:/Xilinx/Vivado/2022.2/data/precomp_hsv/vhdl/xpm" (VHDL-1505)
+-- Analyzing VHDL file "c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_rdEn_fifo_0_0/synth/design_1_rdEn_fifo_0_0.vhd" into library xil_defaultlib (VHDL-9003)
+INFO: analyzing entity 'design_1_rdEn_fifo_0_0' (VHDL-1012)
+INFO: analyzing architecture 'design_1_rdEn_fifo_0_0_arch' of entity 'design_1_rden_fifo_0_0' (VHDL-9006)
+-- Analyzing VHDL file "C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/sources_1/new/read_fifo_en.vhd" into library xil_defaultlib (VHDL-9003)
+INFO: analyzing entity 'rdEn_fifo' (VHDL-1012)
+INFO: analyzing architecture 'Behavioral' of entity 'rden_fifo' (VHDL-9006)
+Listing tops:
+VHDLPriorityTop: library:xil_defaultlib entity:design_1_rdEn_fifo_0_0 arch:
+VHDLTop: library:xil_defaultlib entity:design_1_rden_fifo_0_0 arch:
+VHDLTop: library:xil_defaultlib entity:design_1_rden_fifo_0_0 arch:
+END of tops
+c:/Users/test.COMES/Desktop/baseProject/baseProject.gen/sources_1/bd/design_1/ip/design_1_rdEn_fifo_0_0/synth/design_1_rdEn_fifo_0_0.vhd(56): INFO: processing 'design_1_rdEn_fifo_0_0_default(design_1_rdEn_fifo_0_0_arch)' (VHDL-1067)
+C:/Users/test.COMES/Desktop/baseProject/baseProject.srcs/sources_1/new/read_fifo_en.vhd(34): INFO: processing 'rdEn_fifo_default(Behavioral)' (VHDL-1067)
+srcscan exits with return value 0
